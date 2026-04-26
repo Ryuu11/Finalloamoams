@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Docente</title>
+
+    <!-- Boostrap 5-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Libreria para Iconos de Boostrap 5-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+<header class="sticky-top">
+
+  <!-- NAV SUPERIOR -->
+  <nav class="bg-dark py-4">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center">
+
+      <!-- Logo -->
+      <a class="navbar-brand" href="./index.html">
+        <img src="./img/logo-itla-blanco.webp" alt="ITLA Logo" height="40">
+      </a>
+
+      <!-- Buscador -->
+      <form class="d-flex mt-2 mt-md-0" role="search">
+        <div class="input-group">
+
+          <input type="search"
+                 class="form-control border-0 rounded-start-pill px-4"
+                 placeholder="¿Qué quieres buscar?">
+
+          <button class="btn btn-danger rounded-end-pill px-4" type="submit">
+            <i class="bi bi-search"></i>
+          </button>
+
+        </div>
+      </form>
+
+    </div>
+  </nav>
+
+  <!-- NAV PRINCIPAL -->
+  <nav class="border-bottom bg-white">
+    <div class="container py-3">
+
+      <ul class="nav w-100 justify-content-between text-center">
+
+        <li class="nav-item flex-fill">
+          <a href="./quienes-somos.html" class="nav-link text-primary">Quienes somos</a>
+        </li>
+
+        <li class="nav-item flex-fill">
+          <a href="./historia.html" class="nav-link text-primary">Historia</a>
+        </li>
+
+        <li class="nav-item flex-fill">
+          <a href="./oferta-academica.html" class="nav-link text-primary">Oferta Académica</a>
+        </li>
+
+        <li class="nav-item flex-fill">
+          <a href="./cafe-digital.html" class="nav-link text-primary">Café Digital</a>
+        </li>
+
+        <li class="nav-item flex-fill">
+          <a href="./contacto.html" class="nav-link text-primary">Contacto</a>
+        </li>
+
+        <li class="nav-item flex-fill">
+          <a href="./transparencia.html" class="nav-link text-primary">Transparencia</a>
+        </li>
+
+        <li class="nav-item flex-fill">
+          <a href="./gestion-de-docente.html" class="nav-link text-danger">Gestión Docente</a>
+        </li>
+
+        <li class="nav-item flex-fill">
+          <a href="./rectoria.html" class="nav-link text-primary">Rectoría</a>
+        </li>
+
+        <li class="nav-item flex-fill">
+          <a href="./calidad-de-gestion.html" class="nav-link text-primary">Calidad de Gestión</a>
+        </li>
+
+      </ul>
+
+    </div>
+  </nav>
+
+</header>
+
+<!-- IMAGEN LATERAL Y CONTENIDO PRINCIPAL-->
+
+<div class="container-fluid my-5">
+    <div class="row">
+
+        <!-- SIDEBAR CON IMAGEN -->
+        <div class="col-12 col-lg-3 mb-4">
+
+            <div class="position-lg-sticky top-0">
+
+                <div class="card rounded-4 shadow overflow-hidden">
+                    <img src="./img/docentesgesstion.jpg"
+                        class="img-fluid w-100"
+                        alt="ITLA">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <div class="col-lg-9">
+
+            <div class="bg-white shadow-sm rounded-4 p-4 p-md-5">
+
+                <div class="row g-4">
+
+                    <!-- TEXTO -->
+                    <div class="col-lg-8">
+                        
+                        <!-- TÍTULO -->
+                        <h2 class="fw-bold mb-3">
+                            Gestión Docente
+                        </h2>
+
+                        <!-- SUBTÍTULO -->
+                        <h5 class="text-primary mb-3">
+                            Departamento de Gestión y Desarrollo Docente
+                        </h5>
+
+                        <!-- PÁRRAFO -->
+                        <p class="text-justify">
+                            El Departamento de Gestión Docente del Instituto Tecnológico de Las Américas (ITLA) tiene como objetivo principal garantizar la calidad del proceso educativo mediante la planificación, supervisión y desarrollo continuo del personal docente. A través de iniciativas de capacitación, evaluación y mejora continua, se busca fortalecer las competencias pedagógicas y técnicas del cuerpo académico.
+                        </p>
+
+                        <!-- SECCIÓN DE SERVICIOS -->
+                        <div class="mt-5">
+
+                            <h4 class="fw-bold mb-4">
+                                Servicios que ofrece el departamento a los docentes:
+                            </h4>
+
+                            <h6 class="fw-bold text-primary">
+                                Certificaciones laborales
+                            </h6>
+
+                            <ul class="mb-4">
+                                <li>Recepción de solicitudes: lunes a miércoles</li>
+                                <li>Entrega: viernes de la misma semana</li>
+                            </ul>
+
+                            <h6 class="fw-bold text-primary">
+                                Cartas de retención de impuestos
+                            </h6>
+
+                            <ul class="mb-4">
+                                <li>Recepción de solicitudes: lunes a miércoles</li>
+                                <li>Entrega: viernes de la misma semana</li>
+                            </ul>
+
+                            <h6 class="fw-bold text-primary">
+                                Orientación sobre descuentos de nómina, incluyendo:
+                            </h6>
+
+                            <ul>
+                                <li>Aportes a la Seguridad Social</li>
+                                <li>Descuentos por ley</li>
+                                <li>Retenciones del Impuesto Sobre la Renta (ISR)</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                    <!-- SIDEBAR DERECHO INTERNO -->
+                    <div class="col-lg-4">
+
+                        <!-- CARD CONTACTO -->
+                        <div class="card rounded-4 shadow-lg border-0 mb-4">
+                            <div class="card-body text-center">
+
+                                <h5 class="text-primary fw-bold mb-3">
+                                    Departamento de Gestión Docente
+                                </h5>
+
+                                <p class="mb-2">
+                                    gestiondocente@itla.edu.do
+                                </p>
+
+                                <p class="mb-0">
+                                    809-738-4852
+                                </p>
+
+                            </div>
+                        </div>
+
+                        <!-- FORMULARIO -->
+                        <div class="bg-light rounded-4 p-4 shadow-sm">
+
+                            <h6 class="fw-bold mb-3 text-center">
+                                Solicitar más información
+                            </h6>
+
+                            <form>
+
+                                <!-- NOMBRE -->
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Nombre" required>
+                                </div>
+
+                                <!-- CORREO -->
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Correo electrónico" required>
+                                </div>
+
+                                <!-- COMENTARIO -->
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="3" placeholder="Comentarios" required></textarea>
+                                </div>
+
+                                <!-- BOTÓN -->
+                                <div class="text-center">
+                                    <button class="btn btn-primary fw-bold px-4 rounded-pill">
+                                        Enviar
+                                    </button>
+                                </div>
+
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- EMPIEZA TU CARRERA -->
+<section class="bg-dark text-white py-5">
+
+  <div class="container-xxl">
+
+    <div class="row align-items-center g-4">
+
+      <!-- TEXTO -->
+      <div class="col-lg-6 text-center text-lg-start">
+
+        <h2 class="fw-bold mb-3">
+          ¡Empieza tu carrera aquí!
+        </h2>
+
+        <p class="mb-4">
+          Da el siguiente paso en tu formación tecnológica con el ITLA.
+        </p>
+
+        <a href="./oferta-academica.html" class="btn btn-danger px-4 py-2">
+          Inscríbete
+        </a>
+
+      </div>
+
+      <!-- IMAGEN -->
+      <div class="col-lg-6">
+        <img src="./img/ITLA_0.jpg"
+            class="img-fluid rounded-4 shadow"
+             alt="ITLA">
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+  
+<!-- BOTÓN ACCESIBILIDAD -->
+<button class="btn btn-danger position-fixed bottom-0 end-0 m-4 rounded-circle shadow"
+        data-bs-toggle="offcanvas"  
+        data-bs-target="#accessPanel"
+        >
+  <i class="bi bi-universal-access fs-4"></i>
+</button>
+
+
+<!-- FOOTER -->
+
+<footer class="bg-dark text-white py-5">
+
+  <div class="container">
+
+    <div class="row gy-4 align-items-start">
+
+      <!-- LOGO -->
+      <div class="col-lg-3 border-end border-light border-opacity-25 text-center text-lg-start">
+        <img src="./img/logo-itla-blanco.webp"
+             alt="ITLA"
+             class="img-fluid mb-3"
+             style="max-width: 160px;">
+      </div>
+
+      <!-- CONTENIDO -->
+      <div class="col-lg-9">
+
+        <div class="row gy-4">
+
+          <!-- CONÓCENOS -->
+          <div class="col-md-6 col-lg-3">
+            <h6 class="fw-bold text-uppercase">Conócenos</h6>
+            <div class="border-bottom border-danger border-3 w-50 mb-3"></div>
+
+            <p class="small opacity-75">
+              El Instituto Tecnológico de las Américas (ITLA) es una institución educativa de la República Dominicana que ofrece formación técnica y tecnológica en áreas como desarrollo de software, redes y mecatrónica.
+            </p>
+          </div>
+
+          <!-- CONTÁCTANOS -->
+          <div class="col-md-6 col-lg-3">
+            <h6 class="fw-bold text-uppercase">Contáctanos</h6>
+            <div class="border-bottom border-danger border-3 w-50 mb-3"></div>
+
+            <p class="small mb-2">
+              <i class="bi bi-telephone-fill text-danger me-2"></i>
+              (809)-738-4852
+            </p>
+
+            <p class="small mb-2">
+              <i class="bi bi-telephone-fill text-danger me-2"></i>
+              (809)-793-2557
+            </p>
+
+            <p class="small mb-0">
+              <i class="bi bi-envelope-fill text-danger me-2"></i>
+              info@itla.edu.do
+            </p>
+          </div>
+
+          <!-- BÚSCANOS -->
+          <div class="col-md-6 col-lg-3">
+            <h6 class="fw-bold text-uppercase">Búscanos</h6>
+            <div class="border-bottom border-danger border-3 w-50 mb-3"></div>
+
+            <p class="small">
+              <i class="bi bi-geo-alt-fill text-danger me-2"></i>
+              Autopista Las Américas, Km. 27, PCSD, La Caleta, Boca Chica 11606, R.D.
+            </p>
+          </div>
+
+          <!-- INFÓRMATE -->
+          <div class="col-md-6 col-lg-3">
+            <h6 class="fw-bold text-uppercase">Infórmate</h6>
+            <div class="border-bottom border-danger border-3 w-50 mb-3"></div>
+
+            <ul class="list-unstyled small">
+
+              <li class="mb-2">
+                <i class="bi bi-chevron-right text-danger me-2"></i>
+                <a href="#" class="text-white text-decoration-none opacity-75">
+                  Términos de Uso
+                </a>
+              </li>
+
+              <li class="mb-2">
+                <i class="bi bi-chevron-right text-danger me-2"></i>
+                <a href="#" class="text-white text-decoration-none opacity-75">
+                  Política de Privacidad
+                </a>
+              </li>
+
+              <li>
+                <i class="bi bi-chevron-right text-danger me-2"></i>
+                <a href="#" class="text-white text-decoration-none opacity-75">
+                  Preguntas Frecuentes
+                </a>
+              </li>
+
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- SEALS NORTIC -->
+    <div class="container mt-5">
+
+      <div class="text-center mb-4">
+        <h6 class="text-uppercase fw-bold text-white">
+          Sellos de Certificación
+        </h6>
+        <div class="border-bottom border-danger border-3 w-25 mx-auto mt-2"></div>
+      </div>
+
+      <div class="row justify-content-center g-3">
+
+        <!-- SEAL 1 -->
+        <div class="col-6 col-md-2 text-center">
+          <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+            <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/180"
+                    title="Sello NORTIC A2"
+                    width="100"
+                    height="100"
+                    class="border-0 bg-white rounded">
+            </iframe>
+          </a>
+        </div>
+
+        <!-- SEAL 2 -->
+        <div class="col-6 col-md-2 text-center">
+          <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+            <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/179"
+                    title="Sello NORTIC A3"
+                    width="100"
+                    height="100"
+                    class="border-0 bg-white rounded">
+            </iframe>
+          </a>
+        </div>
+
+        <!-- SEAL 3 -->
+        <div class="col-6 col-md-2 text-center">
+          <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+            <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/182"
+                    title="Sello NORTIC A4"
+                    width="100"
+                    height="100"
+                    class="border-0 bg-white rounded">
+            </iframe>
+          </a>
+        </div>
+
+        <!-- SEAL 4 -->
+        <div class="col-6 col-md-2 text-center">
+          <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+            <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/181"
+                    title="Sello NORTIC E1"
+                    width="100"
+                    height="100"
+                    class="border-0 bg-white rounded">
+            </iframe>
+          </a>
+        </div>
+
+        <!-- SEAL 5 -->
+        <div class="col-6 col-md-2 text-center">
+          <a href="https://nortic.ogtic.gob.do/instituciones/ITLA" target="_blank">
+            <iframe src="https://be.nortic.ogtic.gob.do/StampProcesses/Stamp/645"
+                    title="Sello NORTIC A5"
+                    width="100"
+                    height="100"
+                    class="border-0 bg-white rounded">
+            </iframe>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="text-center mt-5 pt-4 border-top border-light border-opacity-25">
+      <p class="small mb-0 opacity-50">
+        &copy; 2026 Instituto Tecnológico de las Américas (ITLA). Todos los derechos reservados.
+      </p>
+    </div>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
